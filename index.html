@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--META-->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Simple minimal." />
+    <meta name="author" content="Roman Marusenko" />
+
+    <title>Nicklaus Arthur</title>
+    <link rel="icon" type="image/png" href="img/nicklogos.png" />
+
+    <!--CSS-->
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/owl.carousel.css" />
+    <link rel="stylesheet" type="text/css" href="css/magnific-popup.css" />
+    <link rel="stylesheet" type="text/css" href="css/animate.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <!-- Other CSS files with different color that can be linked to HTML page -->
+    <!---
+	<link rel="stylesheet" type="text/css" href="css/style-2.css">
+	<link rel="stylesheet" type="text/css" href="css/style-3.css">
+	<link rel="stylesheet" type="text/css" href="css/style-4.css">
+	<link rel="stylesheet" type="text/css" href="css/style-5.css">
+	<link rel="stylesheet" type="text/css" href="css/style-6.css">
+	<link rel="stylesheet" type="text/css" href="css/style-7.css">
+	<link rel="stylesheet" type="text/css" href="css/style-8.css">
+	-->
+    <link rel="stylesheet" type="text/css" href="css/responsive.css" />
+
+    <style>
+      .email-hover {
+        transition: transform 0.3s ease, color 0.3s ease;
+      }
+
+      .email-hover:hover {
+        color: black;
+        transform: scale(1.2); /* Membuat teks membesar */
+      }
+
+      .image-frame {
+        border-radius: 50%;
+        padding: 10px;
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+      }
+
+      .portrait-img {
+        border-radius: 5%;
+        max-width: 250px;
+        height: auto;
+        transition: transform 0.3s ease;
+      }
+
+      .image-frame:hover {
+        transform: rotate(5deg) scale(1.05);
+      }
+
+      .skill-icon {
+        width: 70px;
+        height: 70px;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto;
+        filter: grayscale(100%);
+      }
+
+      .item h2 {
+        font-weight: 500;
+        margin-top: 10px;
+      }
+
+      .member {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .member:hover {
+        transform: translateY(-10px) scale(1.05);
+      }
+
+      .member .image {
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+        padding-top: 133%; /* 4:3 ratio for portrait */
+      }
+
+      .member .image img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .member .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: 0.3s ease;
+      }
+
+      .member .image:hover .overlay {
+        opacity: 1;
+      }
+
+      .member .overlay ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        gap: 10px;
+      }
+
+      .member .overlay ul li a {
+        color: white;
+        font-size: 18px;
+      }
+
+      .member .image.placeholder {
+        background-color: #ccc; /* Warna abu-abu untuk gambar placeholder */
+        position: relative;
+        width: 100%;
+        padding-top: 133%; /* 4:3 ratio */
+      }
+
+      .member .image img,
+      .member .image.placeholder {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      @media (max-width: 767px) {
+    #contacts .row.justify-center {
+      flex-direction: column !important;
+      align-items: center !important;
+      margin-right: 0 !important;
+    }
+
+    #contacts .row.justify-center > div {
+      margin: 20px 0 !important;
+    }
+
+    #contacts .email-hover {
+      margin-left: 0 !important;
+    }
+  }
+    </style>
+  </head>
+  <body>
+    <!--PRELOADER-->
+    <div id="preloader">
+      <div id="status">&nbsp;</div>
+    </div>
+    <!--PRELOADER-->
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <!--HEADER-->
+          <header>
+            <div class="head header-1">
+              <!--NAVBAR-->
+              <nav class="navbar normal indents" role="navigation">
+                <div class="navbar-header">
+                  <button
+                    type="button"
+                    class="navbar-toggle"
+                    data-toggle="collapse"
+                    data-target=".navbar-collapse"
+                  >
+                    <i class="fa fa-ambulance"></i>
+                  </button>
+                  <a class="" href="index.html">
+                    <img
+                      src="img/nicklogos.png"
+                      alt="Logo"
+                      width="30"
+                      height="auto"
+                      style="margin-top: 20px"
+                    />
+                  </a>
+                </div>
+                <!-- navbar-header -->
+                <div class="navbar-collapse collapse">
+                  <ul class="nav navbar-nav navbar-right">
+                    <li class="current">
+                      <a class="scroll" href="#features">About Me</a>
+                    </li>
+                    <li><a class="scroll" href="#team">projects</a></li>
+                    <li><a class="scroll" href="#contacts">contacts</a></li>
+                  </ul>
+                </div>
+              </nav>
+              <!--NAVBAR-->
+              <!--CAPTION-->
+              <div class="caption">
+                <div class="item">
+                  <h1
+                    class="wow fadeInLeftBig"
+                    data-wow-delay="0.5s"
+                    style="font-weight: 700"
+                  >
+                    Nicklaus Arthur's Portfolio
+                  </h1>
+                  <p
+                    class="wow fadeInRightBig"
+                    data-wow-delay="1s"
+                    style="font-size: 20px"
+                  >
+                    UI/UX Designer
+                  </p>
+                </div>
+              </div>
+              <!--CAPTION-->
+            </div>
+          </header>
+          <!--HEADER-->
+
+          <!--MAIN-->
+          <main>
+            <!--FEATURES-->
+            <section
+              id="features"
+              style="margin-top: 80px; margin-bottom: 80px; margin-left: 60px"
+            >
+              <div class="row">
+                <!-- KIRI: TEXT -->
+                <div class="col-md-7">
+                  <div class="item wow fadeInRight" data-wow-delay="0s">
+                    <div class="text">
+                      <div class="title">
+                        <h2 style="font-weight: bold">
+                          efficient and result-driven
+                        </h2>
+                        <span></span>
+                      </div>
+
+                      <p style="margin-bottom: 1.2em">
+                        I’m 21 years old and currently pursuing my studies in
+                        Visual Communication Design at Universitas Ciputra,
+                        Surabaya. Alongside my university education, I am also
+                        deepening my knowledge in the field of UI/UX design
+                        through hands-on learning at Jay Jay Design School.
+                      </p>
+
+                      <p style="margin-bottom: 1.2em">
+                        My passion lies in crafting visual narratives and
+                        designing digital experiences that are not only
+                        aesthetically pleasing but also intuitive and
+                        meaningful. I believe that design is more than just
+                        visuals—it’s about solving problems, telling stories,
+                        and creating connections between people and technology.
+                      </p>
+
+                      <p>
+                        Whether it’s designing interfaces, creating brand
+                        visuals, or building user journeys, my goal is always to
+                        simplify the complex and make every interaction feel
+                        effortless. I’m continuously exploring new ideas, tools,
+                        and trends to grow as a designer and bring thoughtful
+                        creativity to every project I take on.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- KANAN: GAMBAR -->
+                <div class="col-md-5 text-center my-auto mt-4 mb-4">
+                  <div class="image-frame">
+                    <img
+                      src="img/nickgan.png"
+                      alt="My Portrait"
+                      class="img-fluid rounded portrait-img"
+                      style="max-width: 50%; height: auto"
+                    />
+                  </div>
+                </div>
+              </div>
+              <!-- indents -->
+            </section>
+            <!--FEATURES-->
+
+            <section id="services" class="white" style="margin-top: 80px">
+              <div class="indents">
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="title text-center">
+                      <h2>Education & Experience</h2>
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ROW 1 (Education and Experience) -->
+                <div class="row">
+                  <!-- EDUCATION COLUMN -->
+                  <div class="col-md-6">
+                    <div class="title text-center">
+                      <h3>education</h3>
+                      <span></span>
+                    </div>
+                    <div class="row">
+                      <!-- ITEM 1 - Experience -->
+                      <div class="col-sm-12 text-center mb-4">
+                        <div
+                          class="item wow fadeInUp"
+                          data-wow-delay="0s"
+                          style="
+                            background: #f4f4f4;
+                            padding: 20px;
+                            border-radius: 8px;
+                            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                          "
+                        >
+                          <h2 class="h5">
+                            Bachelor of Visual Design Communications
+                          </h2>
+                          <span></span>
+                          <p>2022-2026</p>
+                          <p>Universitas Ciputra Surabaya</p>
+                        </div>
+                      </div>
+
+                      <!-- ITEM 2 - Experience -->
+                      <div class="col-sm-12 text-center mb-4">
+                        <div
+                          class="item wow fadeInUp"
+                          data-wow-delay="0s"
+                          style="
+                            background: #f4f4f4;
+                            padding: 20px;
+                            border-radius: 8px;
+                            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                          "
+                        >
+                          <h2 class="h5">Senior Highschool Graduate</h2>
+                          <span></span>
+                          <p>2019-2021</p>
+                          <p>Petra 1 Christian Highschool Surabaya</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- EXPERIENCE COLUMN -->
+                  <div class="col-md-6">
+                    <div class="title text-center">
+                      <h3>Experience</h3>
+                      <span></span>
+                    </div>
+                    <div class="row">
+                      <!-- ITEM 1 - Experience -->
+                      <div class="col-sm-12 text-center mb-4">
+                        <div
+                          class="item wow fadeInUp"
+                          data-wow-delay="0s"
+                          style="
+                            background: #f4f4f4;
+                            padding: 20px;
+                            border-radius: 8px;
+                            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                          "
+                        >
+                          <h2 class="h5">Junior UI/UX Designer</h2>
+                          <span></span>
+                          <p>2025-Current</p>
+                          <p>JayJay School</p>
+                        </div>
+                      </div>
+
+                      <!-- ITEM 2 - Experience -->
+                      <div class="col-sm-12 text-center mb-4">
+                        <div
+                          class="item wow fadeInUp"
+                          data-wow-delay="0s"
+                          style="
+                            background: #f4f4f4;
+                            padding: 20px;
+                            border-radius: 8px;
+                            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                          "
+                        >
+                          <h2 class="h5">HR & PR Department</h2>
+                          <span></span>
+                          <p>2023-2024</p>
+                          <p>Student Union VCD</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!--SERVICES-->
+            <section id="services" class="white">
+              <div class="indents">
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="title">
+                      <h2>My Skillset</h2>
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ROW 1 -->
+                <div class="row">
+                  <!--ITEM 1-->
+                  <div class="col-sm-4 text-center">
+                    <div class="item wow fadeInUp" data-wow-delay="0s">
+                      <img src="img/ai.png" alt="AI" class="skill-icon mb-3" />
+                      <h2 class="h5">Adobe Illustrator</h2>
+                    </div>
+                  </div>
+
+                  <!--ITEM 2-->
+                  <div class="col-sm-4 text-center">
+                    <div class="item wow fadeInUp" data-wow-delay="0s">
+                      <img src="img/ps.png" alt="PS" class="skill-icon mb-3" />
+                      <h2 class="h5">Adobe Photoshop</h2>
+                    </div>
+                  </div>
+
+                  <!--ITEM 3-->
+                  <div class="col-sm-4 text-center">
+                    <div class="item wow fadeInUp" data-wow-delay="0s">
+                      <img src="img/ux.png" alt="UX" class="skill-icon mb-3" />
+                      <h2 class="h5">UX Research</h2>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ROW 2 -->
+                <div class="row mt-4">
+                  <!--ITEM 4-->
+                  <div class="col-sm-4 text-center">
+                    <div class="item wow fadeInUp" data-wow-delay="0s">
+                      <img
+                        src="img/figma.png"
+                        alt="Figma"
+                        class="skill-icon mb-3"
+                      />
+                      <h2 class="h5">Figma</h2>
+                    </div>
+                  </div>
+
+                  <!--ITEM 5-->
+                  <div class="col-sm-4 text-center">
+                    <div class="item wow fadeInUp" data-wow-delay="0s">
+                      <img
+                        src="img/uiuix.png"
+                        alt="UI/UX Design"
+                        class="skill-icon mb-3"
+                      />
+                      <h2 class="h5">UI/UX Design</h2>
+                    </div>
+                  </div>
+
+                  <!--ITEM 6-->
+                  <div class="col-sm-4 text-center">
+                    <div class="item wow fadeInUp" data-wow-delay="0s">
+                      <img
+                        src="img/graphic.png"
+                        alt="Graphic Design"
+                        class="skill-icon mb-3"
+                      />
+                      <h2 class="h5">Graphic Design</h2>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!--SERVICES-->
+
+            <!--TEAM-->
+            <section id="team">
+              <div class="indents">
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="title">
+                      <h2>PROJECT</h2>
+                      <span></span>
+                    </div>
+                    <!-- title -->
+                  </div>
+                </div>
+                <!-- row -->
+                <div class="row">
+                  <!-- MEMBER 1 -->
+
+                  <div class="col-sm-4">
+                    <div class="member">
+                      <a
+                        href="rumahjo.html"
+                        class="image"
+                        style="background-color: white; display: block"
+                      >
+                        <img src="img/thumbrumas.png" alt="Member" />
+                        <div class="overlay">
+                          <ul>
+                            <li><i class="fa fa-info-circle"></i></li>
+                          </ul>
+                        </div>
+                      </a>
+                      <h3>RumahJo</h3>
+                      <p>UI/UX Re-Design</p>
+                    </div>
+                  </div>
+
+                  <!-- MEMBER 2 -->
+                  <div class="col-sm-4">
+                    <div class="member">
+                      <a
+                        href="delifit.html"
+                        class="image"
+                        style="background-color: white; display: block"
+                      >
+                        <img src="img/thumbdelis.png" alt="Member" />
+                        <div class="overlay">
+                          <ul>
+                            <li><i class="fa fa-info-circle"></i></li>
+                          </ul>
+                        </div>
+                      </a>
+                      <h3>delifit</h3>
+                      <p>UI/UX Design</p>
+                    </div>
+                  </div>
+
+                  <!-- MEMBER 3 -->
+                  <div class="col-sm-4">
+                    <div class="member">
+                      <a
+                        href="jayjay.html"
+                        class="image"
+                        style="background-color: white; display: block"
+                      >
+                        <img src="img/thumbjajays.png" alt="Member" />
+                        <div class="overlay">
+                          <ul>
+                            <li><i class="fa fa-info-circle"></i></li>
+                          </ul>
+                        </div>
+                      </a>
+                      <h3>jayjay course</h3>
+                      <p>UX Research</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- indents -->
+            </section>
+            <!--TEAM-->
+
+            <!--CONTACTS-->
+            <section id="contacts" class="white">
+              <div class="indents">
+                <div class="row">
+                  <div class="col-md-12 text-center">
+                    <div class="title">
+                      <h2>Contact Us</h2>
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="row justify-center text-center"
+                  style="margin-right: 200px"
+                >
+                  <!-- ADDRESS -->
+                  <div
+                    class="col-sm-2 col-sm-offset-3 col-md-2 wow fadeInDown"
+                    data-wow-delay="0.4s"
+                    style="margin-right: 60px"
+                  >
+                    <h3>Address</h3>
+                    <p>Citraland<br />Surabaya</p>
+                  </div>
+
+                  <!-- E-MAIL -->
+                  <div
+                    class="col-sm-2 col-md-2 wow fadeInDown"
+                    data-wow-delay="0.8s"
+                    style="margin-left: 40px; margin-right: 60px"
+                  >
+                    <h3>E-mail</h3>
+                    <p style="margin-left: -30px" class="email-hover">
+                      nicklausarthur005@gmail.com
+                    </p>
+                  </div>
+
+                  <!-- PHONE -->
+                  <div
+                    class="col-sm-2 col-md-2 wow fadeInDown"
+                    data-wow-delay="1.2s"
+                    style="margin-left: 40px"
+                  >
+                    <h3>Phone</h3>
+                    <p>+62 8510 8058 999</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!--CONTACTS-->
+
+            <!--FOOTER-->
+            <footer>
+              <div class="indents">
+                <div class="row">
+                  <div class="col-sm-2"></div>
+                  <div class="col-sm-12">
+                    <ul class="flex justify-center">
+                      <li style="margin-right: 100px">
+                        <a href="https://line.me/ti/p/8LpF3QV0YN"
+                          ><i class="fa fa-comment" style="font-size: 30px"></i
+                        ></a>
+                      </li>
+                      <li style="margin-right: 100px">
+                        <a href="https://www.behance.net/n495"
+                          ><i class="fa fa-behance" style="font-size: 30px"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="https://www.instagram.com/arthur.nap/"
+                          ><i
+                            class="fa fa-instagram"
+                            style="font-size: 30px"
+                          ></i
+                        ></a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </footer>
+            <!--FOOTER-->
+          </main>
+          <!--MAIN-->
+        </div>
+        <!-- col-lg-12 -->
+      </div>
+      <!-- row -->
+    </div>
+    <!-- container -->
+    <a class="scrolltop" href="#"><i class="fa fa-chevron-up"></i></a>
+    <!--JAVASCRIPTS-->
+    <script src="js/jquery-2.1.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/waypoints.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.sticky.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/imagesloaded.pkgd.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
